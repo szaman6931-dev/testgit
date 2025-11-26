@@ -52,10 +52,12 @@ table Order_Details
 		annotation SummarizationSetBy = Automatic
 
 	column Discount
-		dataType: double
+		dataType: int64
 		lineageTag: e6ca9cf4-89aa-429f-9cad-416961fb4e43
 		summarizeBy: sum
 		sourceColumn: Discount
+
+		changedProperty = DataType
 
 		annotation SummarizationSetBy = Automatic
 
